@@ -1,0 +1,7 @@
+# Foundry dependencies (restaurar con: forge install)
+sc/lib/
+
+# env files
+.env
+.env.local
+.env*.local
